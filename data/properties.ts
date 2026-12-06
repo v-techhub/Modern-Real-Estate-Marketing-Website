@@ -1,0 +1,268 @@
+import type { PropertyListing } from "./types";
+
+export const PROPERTIES: PropertyListing[] = [
+  {
+    id: "serenity-tower",
+    title: "Serenity Tower",
+    tagline: "Cantilevered travertine and acoustic glass above the Los Angeles basin",
+    location: "USA/California/Los Angeles",
+    country: "USA",
+    propertyType: "Residence",
+    category: "buy",
+    price: 340000,
+    priceLabel: "$340,000",
+    areaSqm: 300,
+    floors: 1,
+    beds: 5,
+    baths: 3,
+    image: "/images/properties/serenity-tower.jpg",
+    gallery: [
+      "/images/properties/serenity-tower.jpg",
+      "/images/services-villa.jpg",
+      "/images/hero-villa-twilight.jpg",
+    ],
+    summary:
+      "Glass-and-travertine architectural residence featuring seamless indoor-outdoor entertaining terraces and smart climate automation.",
+    narrative: [
+      "Conceived as a quiet horizontal pavilion, Serenity Tower dissolves the boundary between interior gallery spaces and the surrounding canyon light. Motorized floor-to-ceiling Vitrocsa glazing pockets completely into honed limestone piers, opening the main living salon onto a 14-meter reflecting terrace.",
+      "At dusk, recessed 2700K architectural soffit lighting traces the cantilevered roofline while circadian climate zoning and acoustic triple-glazing maintain library-grade stillness throughout all five bedroom suites.",
+    ],
+    materials: [
+      { name: "Honed Roman Travertine", origin: "Tivoli, Italy" },
+      { name: "Thermally Broken Steel", origin: "Zurich, Switzerland" },
+      { name: "Rift-Cut White Oak", origin: "Oregon, USA" },
+    ],
+    neighborhood: [
+      { label: "Private Aviation", value: "18 min to Van Nuys" },
+      { label: "Dining & Culture", value: "9 min to Beverly Hills" },
+      { label: "Annual Sunlight", value: "284 days / year" },
+    ],
+    highlights: ["Travertine courtyard", "Smart climate zoning", "Private 2-car gallery"],
+    advisorId: "olivia-barnes",
+  },
+  {
+    id: "island-retreat",
+    title: "Island Retreat",
+    tagline: "Zero-edge infinity living suspended over Exuma turquoise flats",
+    location: "Caribbean/Bahamas/Exuma",
+    country: "Bahamas",
+    propertyType: "Villa",
+    category: "buy",
+    price: 220000,
+    priceLabel: "$220,000",
+    areaSqm: 250,
+    floors: 1,
+    beds: 4,
+    baths: 1,
+    image: "/images/properties/island-retreat.jpg",
+    gallery: [
+      "/images/properties/island-retreat.jpg",
+      "/images/properties/comporta-beach.jpg",
+      "/images/properties/azura-villa.jpg",
+    ],
+    summary:
+      "Cantilevered white coastal villa with a zero-edge infinity pool overlooking tranquil turquoise waters in Exuma.",
+    narrative: [
+      "Positioned directly above a private coral cove in Exuma, Island Retreat is engineered in marine-grade white concrete and hurricane-rated architectural glass. Deep cantilevered overhangs naturally shade the interior living pavilion from midday tropical glare while framing uninterrupted Atlantic horizons.",
+      "A 16-meter saltwater infinity pool visually merges with the sea beyond, flanked by bleached teak sun decks and a private staircase descending straight to the shoreline.",
+    ],
+    materials: [
+      { name: "Marine Pozzolan Concrete", origin: "Nassau, Bahamas" },
+      { name: "Burmese Teak Decking", origin: "FSC Certified" },
+      { name: "Impact Laminated Glass", origin: "Miami, USA" },
+    ],
+    neighborhood: [
+      { label: "Airport Access", value: "14 min to Exuma Intl" },
+      { label: "Deepwater Marina", value: "6 min by tender" },
+      { label: "Water Clarity", value: "30m+ visibility" },
+    ],
+    highlights: ["Zero-edge infinity pool", "Direct beach access", "Hurricane-rated glazing"],
+    advisorId: "amara-okafor",
+  },
+  {
+    id: "mountain-lodge",
+    title: "Mountain Lodge",
+    tagline: "Two-story alpine sanctuary framed in architectural concrete and cedar",
+    location: "USA/Colorado/Aspen",
+    country: "USA",
+    propertyType: "Chalet",
+    category: "buy",
+    price: 500000,
+    priceLabel: "$500,000",
+    areaSqm: 400,
+    floors: 2,
+    beds: 6,
+    baths: 3,
+    image: "/images/properties/mountain-lodge.jpg",
+    gallery: [
+      "/images/properties/mountain-lodge.jpg",
+      "/images/hero-villa-finished.jpg",
+      "/images/hero-villa-twilight.jpg",
+    ],
+    summary:
+      "Two-story alpine sanctuary crafted in architectural concrete, warm cedar, and triple-pane panoramic glass.",
+    narrative: [
+      "Set along a quiet pine ridge above Aspen, Mountain Lodge balances raw board-formed concrete with warm western red cedar soffits. Double-height glazing captures sweeping views of the Continental Divide while radiant hydronic floors keep every terrace snow-free all winter.",
+      "The lower level houses a dedicated ski-prep gallery, cedar Finnish sauna, and acoustic screening room, while the upper primary wing opens onto a private cantilevered alpine deck.",
+    ],
+    materials: [
+      { name: "Board-Formed Concrete", origin: "Colorado, USA" },
+      { name: "Western Red Cedar", origin: "British Columbia" },
+      { name: "Triple-Pane Low-E Glass", origin: "Austria" },
+    ],
+    neighborhood: [
+      { label: "Ski Access", value: "Direct ski-in / ski-out" },
+      { label: "Aspen Core", value: "7 min drive" },
+      { label: "Elevation", value: "2,440m alpine ridge" },
+    ],
+    highlights: ["Heated alpine terraces", "Cedar wellness sauna", "Ski-in access"],
+    advisorId: "marcus-lee",
+  },
+  {
+    id: "comporta-beach-lux",
+    title: "Comporta Beach Lux",
+    tagline: "Sun-drenched Atlantic modernism tucked among umbrella pines",
+    location: "Portugal/Comporta Coast/Comporta",
+    country: "Portugal",
+    propertyType: "Villa",
+    category: "buy",
+    price: 396000,
+    priceLabel: "$396,000",
+    areaSqm: 230,
+    floors: 1,
+    beds: 3,
+    baths: 2,
+    image: "/images/properties/comporta-beach.jpg",
+    gallery: [
+      "/images/properties/comporta-beach.jpg",
+      "/images/properties/tulum-eco.jpg",
+      "/images/properties/island-retreat.jpg",
+    ],
+    summary:
+      "Sun-drenched whitewashed coastal estate surrounded by umbrella pines, featuring a saltwater lap pool and teak deck.",
+    narrative: [
+      "Inspired by Comporta's understated fishing-cabana heritage, this low-slung whitewashed estate sits lightly among wild coastal dunes and fragrant umbrella pines. Wide timber pergolas filter the golden Portuguese afternoon light across micro-cement floors.",
+      "Designed for effortless barefoot living, the central courtyard links the main living pavilion, outdoor summer kitchen, and 18-meter saltwater lap pool.",
+    ],
+    materials: [
+      { name: "Limewash Stucco", origin: "Alentejo, Portugal" },
+      { name: "Reclaimed Maritime Pine", origin: "Comporta Coast" },
+      { name: "Estremoz Marble", origin: "Portugal" },
+    ],
+    neighborhood: [
+      { label: "Atlantic Dunes", value: "4 min walk" },
+      { label: "Lisbon Intl Airport", value: "65 min drive" },
+      { label: "Golf & Equestrian", value: "8 min" },
+    ],
+    highlights: ["Saltwater lap pool", "Outdoor summer kitchen", "Private pine grove"],
+    advisorId: "carlos-garcia",
+  },
+  {
+    id: "tulum-eco-retreat",
+    title: "Tulum Eco Retreat",
+    tagline: "Off-grid limestone sanctuary with passive solar cooling",
+    location: "Mexico/Yucatan/Tulum",
+    country: "Mexico",
+    propertyType: "Villa",
+    category: "new-developments",
+    price: 450000,
+    priceLabel: "$450,000",
+    areaSqm: 150,
+    floors: 1,
+    beds: 2,
+    baths: 2,
+    image: "/images/properties/tulum-eco.jpg",
+    gallery: [
+      "/images/properties/tulum-eco.jpg",
+      "/images/services-villa.jpg",
+      "/images/properties/comporta-beach.jpg",
+    ],
+    summary:
+      "Minimalist limestone and timber retreat designed for off-grid serenity with passive solar cooling and private plunge court.",
+    narrative: [
+      "Crafted from local Yucatan chukum plaster and hand-quarried limestone, Tulum Eco Retreat is an exercise in quiet, regenerative luxury. Cross-ventilated breezeways and shaded cenote-style plunge courts keep interior spaces naturally cool year-round.",
+      "Supported by a concealed solar microgrid and rainwater filtration, the residence delivers complete energy autonomy with 24/7 private estate concierge.",
+    ],
+    materials: [
+      { name: "Natural Chukum Plaster", origin: "Yucatan, Mexico" },
+      { name: "Tzalam Hardwood", origin: "Sustainable Maya Forest" },
+      { name: "Hand-Honed Limestone", origin: "Mérida, Mexico" },
+    ],
+    neighborhood: [
+      { label: "Beach Clubs", value: "8 min by e-bike" },
+      { label: "Tulum Intl Airport", value: "28 min" },
+      { label: "Energy Autonomy", value: "100% solar microgrid" },
+    ],
+    highlights: ["Solar microgrid ready", "Limestone courtyard", "24/7 concierge"],
+    advisorId: "kwame-mensah",
+  },
+  {
+    id: "azura-villa",
+    title: "Azura Villa",
+    tagline: "Sculptural Cycladic geometry perched above the Aegean Sea",
+    location: "Greece/Cyclades/Mykonos",
+    country: "Greece",
+    propertyType: "Villa",
+    category: "commercial",
+    price: 470000,
+    priceLabel: "$470,000",
+    areaSqm: 420,
+    floors: 2,
+    beds: 5,
+    baths: 3,
+    image: "/images/properties/azura-villa.jpg",
+    gallery: [
+      "/images/properties/azura-villa.jpg",
+      "/images/properties/island-retreat.jpg",
+      "/images/hero-villa-twilight.jpg",
+    ],
+    summary:
+      "Sculptural Cycladic residence positioned above the Aegean with dual-level entertaining decks and high-yield seasonal demand.",
+    narrative: [
+      "Carved into a sun-baked granite promontory overlooking the Aegean, Azura Villa pairs pure Cycladic minimalism with institutional hospitality performance. Two terraced levels cascade toward a cantilevered horizon pool and sunken sunset fire lounge.",
+      "With a detached guest pavilion, private chef's pantry, and turnkey seasonal management, Azura Villa commands both personal sanctuary and strong annual yield.",
+    ],
+    materials: [
+      { name: "Cycladic Dry-Stack Stone", origin: "Mykonos, Greece" },
+      { name: "Naxos White Marble", origin: "Cyclades" },
+      { name: "Brushed Bronze Hardware", origin: "Athens, Greece" },
+    ],
+    neighborhood: [
+      { label: "Mykonos Town", value: "10 min drive" },
+      { label: "Private Helipad", value: "4 min" },
+      { label: "Est. Gross Yield", value: "10.0% annually" },
+    ],
+    highlights: ["Aegean panoramic deck", "Turnkey hospitality yield", "Guest pavilion"],
+    advisorId: "amara-okafor",
+  },
+];
+
+export const PROPERTY_COUNTRIES = [
+  "All countries",
+  "USA",
+  "Bahamas",
+  "Portugal",
+  "Mexico",
+  "Greece",
+];
+
+export const PROPERTY_TYPES = [
+  "New property",
+  "Villa",
+  "Residence",
+  "Chalet",
+];
+
+export const PRICE_RANGES = [
+  { label: "$200,000–$500,000", min: 200000, max: 500000 },
+  { label: "$200,000–$350,000", min: 200000, max: 350000 },
+  { label: "$350,000–$500,000", min: 350000, max: 500000 },
+  { label: "All prices", min: 0, max: 10000000 },
+];
+
+export const SIZE_RANGES = [
+  { label: "All sizes (m²)", min: 0 },
+  { label: "200+ m²", min: 200 },
+  { label: "300+ m²", min: 300 },
+  { label: "400+ m²", min: 400 },
+];

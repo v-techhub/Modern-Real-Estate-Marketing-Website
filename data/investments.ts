@@ -1,0 +1,103 @@
+import type { InvestmentMetric, InvestmentOffer } from "./types";
+
+export const INVESTMENT_METRICS: InvestmentMetric[] = [
+  {
+    id: "total-return",
+    label: "Total return",
+    value: "19%",
+    bars: [
+      { month: "Jan", value: 42, display: "14.2%" },
+      { month: "Feb", value: 48, display: "14.8%" },
+      { month: "Mar", value: 45, display: "14.5%" },
+      { month: "Apr", value: 58, display: "15.9%" },
+      { month: "May", value: 64, display: "16.4%" },
+      { month: "Jun", value: 55, display: "15.5%" },
+      { month: "Jul", value: 72, display: "17.2%" },
+      { month: "Aug", value: 84, display: "18.4%" },
+      { month: "Sep", value: 78, display: "17.8%" },
+      { month: "Oct", value: 92, display: "19.0%" },
+    ],
+  },
+  {
+    id: "net-cashflow",
+    label: "Cumulative net cashflow",
+    value: "$820,000",
+    bars: [
+      { month: "Jan", value: 28, display: "$210k" },
+      { month: "Feb", value: 34, display: "$275k" },
+      { month: "Mar", value: 40, display: "$340k" },
+      { month: "Apr", value: 46, display: "$410k" },
+      { month: "May", value: 54, display: "$490k" },
+      { month: "Jun", value: 62, display: "$560k" },
+      { month: "Jul", value: 70, display: "$640k" },
+      { month: "Aug", value: 79, display: "$715k" },
+      { month: "Sep", value: 88, display: "$775k" },
+      { month: "Oct", value: 96, display: "$820k" },
+    ],
+  },
+  {
+    id: "average-irr",
+    label: "Average IRR",
+    value: "14%",
+    bars: [
+      { month: "Jan", value: 36, display: "11.0%" },
+      { month: "Feb", value: 52, display: "12.4%" },
+      { month: "Mar", value: 44, display: "11.8%" },
+      { month: "Apr", value: 60, display: "12.9%" },
+      { month: "May", value: 54, display: "12.5%" },
+      { month: "Jun", value: 74, display: "13.6%" },
+      { month: "Jul", value: 88, display: "14.4%" },
+      { month: "Aug", value: 70, display: "13.3%" },
+      { month: "Sep", value: 64, display: "13.0%" },
+      { month: "Oct", value: 78, display: "14.0%" },
+    ],
+  },
+];
+
+export const INVESTMENT_OFFERS: InvestmentOffer[] = [
+  {
+    id: "inv-azura",
+    title: "Azura Villa",
+    location: "Greece/Cyclades/Mykonos",
+    areaSqm: 650,
+    floors: 2,
+    beds: 5,
+    baths: 3,
+    description:
+      "More than a residence — a curated living concept. Enjoy private concierge, peaceful courtyards, and custom interiors for daily life.",
+    monthlyIncome: "$7,000",
+    roi: "10%",
+    annualReturn: "$11,275",
+    image: "/images/properties/island-retreat.jpg",
+  },
+  {
+    id: "inv-serenity-harbor",
+    title: "Serenity Harbor",
+    location: "Italy/Tuscany/Siena",
+    areaSqm: 550,
+    floors: 2,
+    beds: 5,
+    baths: 2,
+    description:
+      "A tranquil retreat set amidst rolling hills, with lush gardens, a pool, and stunning countryside views. Ideal for relaxation and events.",
+    monthlyIncome: "$9,500",
+    roi: "12%",
+    annualReturn: "$14,500",
+    image: "/images/properties/comporta-beach.jpg",
+  },
+  {
+    id: "inv-ocean-breeze",
+    title: "Ocean Breeze Retreat",
+    location: "Spain/Andalusia/Marbella",
+    areaSqm: 800,
+    floors: 2,
+    beds: 4,
+    baths: 1,
+    description:
+      "A chic coastal villa offering beach access, amenities, and breathtaking ocean views, designed for an ideal seaside retreat.",
+    monthlyIncome: "$15,000",
+    roi: "15%",
+    annualReturn: "$22,000",
+    image: "/images/properties/serenity-tower.jpg",
+  },
+];
