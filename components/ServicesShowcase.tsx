@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { SERVICE_STEPS } from "@/data/services";
 import { BlurFade } from "./motion/BlurFade";
@@ -14,6 +14,7 @@ interface ServicesShowcaseProps {
 export function ServicesShowcase({ onGetConsultation }: ServicesShowcaseProps) {
   const [activeIndex, setActiveIndex] = useState(1);
   const [inspectBlueprint, setInspectBlueprint] = useState(false);
+  const blueprintTriggerRef = useRef<HTMLButtonElement>(null);
   const current = SERVICE_STEPS[activeIndex];
 
   return (
@@ -99,10 +100,31 @@ export function ServicesShowcase({ onGetConsultation }: ServicesShowcaseProps) {
         <div className="relative min-h-[340px] lg:col-span-7 bg-[#EFEFEF] overflow-hidden">
           <DistortionWave
             revealed={inspectBlueprint}
-            direction="horizontal"
-            className="h-full w-full min-h-[340px]"
+            type="horizontal"
+            source={blueprintTriggerRef}
+            className="h-full w-full min-h-[340px] bg-[#EFEFEF]"
+            overlay={
+              <button
+                ref={blueprintTriggerRef}
+                type="button"
+                onClick={() => setInspectBlueprint((prev) => !prev)}
+                className="btn-press absolute bottom-5 right-5 w-44 sm:w-52 rounded-[8px] bg-white p-2.5 text-left shadow-xl border border-black/10 hover:border-[#141414]"
+              >
+                <img
+                  src="/images/floorplan.jpg"
+                  alt={current.floorplanCaption}
+                  className="aspect-[4/3] w-full rounded-[4px] object-cover"
+                />
+                <p className="mt-1.5 flex items-center justify-between text-[10px] font-medium text-[#141414]">
+                  <span className="truncate">{current.floorplanCaption}</span>
+                  <span className="ml-2 shrink-0 text-[#78787D]">
+                    {inspectBlueprint ? "Photo" : "Expand"}
+                  </span>
+                </p>
+              </button>
+            }
             revealedContent={
-              <div className="flex h-full w-full flex-col items-center justify-center bg-white p-8">
+              <div className="flex h-full min-h-[340px] w-full flex-col items-center justify-center bg-white p-8">
                 <img
                   src="/images/floorplan.jpg"
                   alt={current.floorplanCaption}
@@ -114,38 +136,21 @@ export function ServicesShowcase({ onGetConsultation }: ServicesShowcaseProps) {
               </div>
             }
           >
-            <AnimatePresence mode="wait">
-              <motion.img
-                key={current.image}
-                src={current.image}
-                alt={current.title}
-                initial={{ opacity: 0.4, transform: "scale(1.03)" }}
-                animate={{ opacity: 1, transform: "scale(1)" }}
-                exit={{ opacity: 0.4 }}
-                transition={{ duration: 0.35, ease: [0.23, 1, 0.32, 1] }}
-                className="h-full min-h-[340px] w-full object-cover"
-              />
-            </AnimatePresence>
+            <div className="h-full min-h-[340px] w-full bg-[#EFEFEF]">
+              <AnimatePresence mode="wait">
+                <motion.img
+                  key={current.image}
+                  src={current.image}
+                  alt={current.title}
+                  initial={{ opacity: 0.4, transform: "scale(1.03)" }}
+                  animate={{ opacity: 1, transform: "scale(1)" }}
+                  exit={{ opacity: 0.4 }}
+                  transition={{ duration: 0.35, ease: [0.23, 1, 0.32, 1] }}
+                  className="h-full min-h-[340px] w-full object-cover"
+                />
+              </AnimatePresence>
+            </div>
           </DistortionWave>
-
-          {/* Interactive Floorplan Blueprint Card (triggers Distortion Wave) */}
-          <button
-            type="button"
-            onClick={() => setInspectBlueprint((prev) => !prev)}
-            className="btn-press absolute bottom-5 right-5 z-30 w-44 sm:w-52 rounded-[8px] bg-white p-2.5 text-left shadow-xl border border-black/10 hover:border-[#141414]"
-          >
-            <img
-              src="/images/floorplan.jpg"
-              alt={current.floorplanCaption}
-              className="aspect-[4/3] w-full rounded-[4px] object-cover"
-            />
-            <p className="mt-1.5 flex items-center justify-between text-[10px] font-medium text-[#141414]">
-              <span className="truncate">{current.floorplanCaption}</span>
-              <span className="ml-2 shrink-0 text-[#78787D]">
-                {inspectBlueprint ? "Photo" : "Expand"}
-              </span>
-            </p>
-          </button>
         </div>
       </BlurFade>
     </section>

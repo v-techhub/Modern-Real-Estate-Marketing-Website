@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
 import { CheckCircle2, X } from "lucide-react";
 import { DistortionWave } from "./ui/distortion-wave";
@@ -20,6 +20,7 @@ export function ConsultationModal({
   const [email, setEmail] = useState("");
   const [notes, setNotes] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const submitBtnRef = useRef<HTMLButtonElement>(null);
 
   const handleClose = () => {
     setSubmitted(false);
@@ -71,9 +72,11 @@ export function ConsultationModal({
 
         <DistortionWave
           revealed={submitted}
-          direction="vertical"
+          type="vertical"
+          source={submitBtnRef}
+          className="bg-white"
           revealedContent={
-            <div className="flex h-full flex-col items-center justify-center p-8 text-center">
+            <div className="flex h-full flex-col items-center justify-center bg-white p-8 text-center">
               <CheckCircle2 className="h-11 w-11 text-emerald-600" />
               <h3 className="mt-3.5 text-[20px] font-normal tracking-tight text-[#141414]">
                 Consultation requested
@@ -93,7 +96,7 @@ export function ConsultationModal({
             </div>
           }
         >
-          <form onSubmit={handleSubmit} className="space-y-4 p-6">
+          <form onSubmit={handleSubmit} className="space-y-4 bg-white p-6">
             <div>
               <h3 className="text-[20px] font-normal tracking-tight text-[#141414]">
                 Get consultation
@@ -147,6 +150,7 @@ export function ConsultationModal({
             </div>
 
             <button
+              ref={submitBtnRef}
               type="submit"
               className="btn-press w-full rounded-[4px] bg-[#141414] py-2.5 text-[13px] font-medium text-white hover:bg-[#27272A]"
             >
